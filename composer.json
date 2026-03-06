@@ -33,6 +33,10 @@
         {  
             "name": "Marifer López Mares",
             "email": "marifer.mares@sw.com.mx"
+        },
+        {
+            "name": "Rodrigo Sanvicente",
+            "email": "rodrigo.sanvicente@maristas.edu.mx"
         }
     ],
     "require-dev": {

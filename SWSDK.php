@@ -5,7 +5,7 @@
     require_once dirname(__FILE__) . '/SWServices/Authentication/AuthRequest.php';
     require_once dirname(__FILE__) . '/SWServices/Stamp/StampRequest.php';
     require_once dirname(__FILE__) . '/SWServices/Stamp/StampService.php';
-    require_once dirname(__FILE__) . '/SWServices/Issuer/IssuerService.php';
+    require_once dirname(__FILE__) . '/SWServices/Issuer/EmisionTimbrado.php';
     require_once dirname(__FILE__) . '/SWServices/Retention/RetencionesHelper.php';
     require_once dirname(__FILE__) . '/SWServices/Retention/RetencionesRequest.php';
     require_once dirname(__FILE__) . '/SWServices/Retention/RetencionesService.php';
